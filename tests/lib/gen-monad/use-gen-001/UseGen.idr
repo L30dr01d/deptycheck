@@ -29,4 +29,6 @@ printOnce n gen = for' (iterateN n S Z) $ \v => do
     print s = putStrLn s >> fflush stdout
 
 main : IO Unit
-main = printOnce 5 $ fin_uni_gen {rc=6}
+main = do
+  putStrLn "Failed test number 2"
+  printOnce 5 $ fin_uni_gen {rc=6}
