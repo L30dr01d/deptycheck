@@ -24,6 +24,7 @@ genY = deriveGen
 
 main : IO ()
 main = do
+  putStrLn "Failed test number 1"
   let ci = initCoverageInfo genY
   let vs = unGenTryND 100 someStdGen $ genY $ limit 10
   let mc = concatMap fst vs
